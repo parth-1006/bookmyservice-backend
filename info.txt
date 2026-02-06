@@ -1,0 +1,8 @@
+modular monolith model
+
+#Package:Responsibility
+controller:REST endpoints (/api/auth/signup, /api/auth/login, /api/auth/verify-otp)
+service:Business logic (signup flow, OTP generation, password encryption, etc.)
+repository:JPA repositories for User and EmailOtp
+entity:Database entities (User.java, EmailOtp.java)
+dto:Request/response objects (SignupRequest.java, LoginRequest.java, OtpVerifyRequest.java)
